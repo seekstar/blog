@@ -37,6 +37,12 @@ zellij da
 
 ## Agent
 
+### dsh
+
+```shell
+npm i -g @deepseek-ai/dsh@latest
+```
+
 ### opencode
 
 比较知名的开源agent。大部分模型应该都支持。
