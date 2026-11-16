@@ -40,7 +40,12 @@ zellij da
 ### dsh
 
 ```shell
+# 查看各个分发标签对应的版本
+npm view @deepseek-ai/dsh dist-tags
+# 安装最新稳定版
 npm i -g @deepseek-ai/dsh@latest
+# 安装最新预览版
+npm i -g @deepseek-ai/dsh@next
 ```
 
 ### opencode
